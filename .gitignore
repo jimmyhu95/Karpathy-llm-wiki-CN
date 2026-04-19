@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Local runtime artifacts
+.deploy-meta.json
+
+# Obsidian local state
+.obsidian/workspace.json
+.obsidian/plugins/*/data.json
+.obsidian/plugins/*/.install-meta.json
+
+# Codex
+.codex
